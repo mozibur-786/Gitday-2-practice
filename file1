@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     stages {
-        stage('git checkout') {
+        stage('git clone') {
             steps {
                git branch: 'main', url: 'https://github.com/CloudTechDevOps/Terraform-0730am.git'
             }
